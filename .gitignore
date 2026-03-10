@@ -36,6 +36,10 @@ yarn-error.log*
 # vercel
 .vercel
 
+# data and uploads
+/data/
+/uploads/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
